@@ -1,5 +1,4 @@
 # 💫 About Me:
-# 💫 About Me:
 Hi there, I'm Suraj Sasmal! 👋<br><br>🎓 Computer Science Student | 💻 Aspiring Software Developer & Data Analyst<br><br>- 🌱 Currently learning C++, Python, Data Structures & Algorithms.<br>- 📊 Exploring Data Analysis, Data Visualization and Exploratory Data Analysis (EDA).<br>- 🚀 Building projects to improve my programming and analytical skills.<br>- 🤖 Interested in Artificial Intelligence, Software Development and Data Science.<br>- 🎯 Goal: Become a skilled Software Engineer and Data Analyst.<br><br>### 🛠️ Tech Stack & Tools<br><br>Programming Languages:<br>- C++<br>- Python<br><br>Python Libraries:<br>- NumPy<br>- Pandas<br>- Flask<br>- Matplotlib<br>- Seaborn<br><br>Data Analytics & Visualization:<br>- Exploratory Data Analysis (EDA)<br>- Microsoft Excel<br>- Power BI<br><br>Development Tools:<br>- Git<br>- GitHub<br>- VS Code<br><br><br>
 
 
